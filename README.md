@@ -4,7 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=E63946&center=true&vCenter=true&width=600&lines=Java+%2B+Spring+Boot+%2B+React;Building+real+projects%2C+step+by+step;Open+to+a+one-month+internship+-+May+2027)](https://git.io/typing-svg)
 
-![Open to internship](https://img.shields.io/badge/Open_to_internship-May_2027-E63946?style=for-the-badge)
 ![Agadir](https://img.shields.io/badge/Agadir-Morocco-000000?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Profile views](https://komarev.com/ghpvc/?username=zttnrkz&style=for-the-badge&color=E63946)
 
