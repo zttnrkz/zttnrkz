@@ -63,7 +63,7 @@ public class Zakaria {
 
 | Project | Description | Stack |
 |---|---|---|
-| **Markazna — مركزنا** *(in development)* | Multi-center tutoring management platform: students, teachers, groups, payments, receipts, reports and an integrated AI assistant | React · Spring Boot · PostgreSQL |
+| **Markazna — مركزنا** *(in development)* | Multi-center tutoring management platform: students, teachers, groups, payments, receipts, reports and an integrated AI assistant | React · Spring Boot · MySQL |
 | [**Pixel Heart**](https://github.com/zttnrkz/PixelHeartGame) — [play it live](https://pixelheartgame.netlify.app/) | Pixel-art arcade game, playable on desktop and mobile | HTML · CSS · JavaScript |
 | [**Mawaqit Salat**](https://github.com/zttnrkz/mawaqitSalat) | Prayer times web app with city search and live countdown | JavaScript · Aladhan API · Bootstrap |
 
@@ -80,9 +80,9 @@ public class Zakaria {
 
 | | |
 |---|---|
-| 🔨 Working on | Markazna — phase 2 |
-| 📚 Learning | Spring Boot · React · PostgreSQL |
-| 🎯 Goal | One-month internship — May 2027 |
+| 🔨 Working on | Markazna |
+| 📚 Learning | Spring Boot · React · MySQL |
+
 
 ## 📫 Let's Connect
 
@@ -92,6 +92,6 @@ public class Zakaria {
 
 <div align="center">
 
-*From zero to hero — build real things, learn every day.*
+*From zero to hero .*
 
 </div>
