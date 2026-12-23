@@ -1,96 +1,47 @@
-<div align="center">
+# Salut, je suis Zakaria — Développeur Java Full Stack en formation 👋
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:8B0000&height=180&section=header&text=Zakaria%20Nait%20Tizi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descSize=18)
+Je construis des applications web avec Java, Spring Boot et React, et j'apprends en réalisant de vrais projets.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=E63946&center=true&vCenter=true&width=600&lines=Java+%2B+Spring+Boot+%2B+React;Building+real+projects%2C+step+by+step;Open+to+a+one-month+internship+-+May+2027)](https://git.io/typing-svg)
+## Je suis Zakaria Nait Tizi
 
-![Agadir](https://img.shields.io/badge/Agadir-Morocco-000000?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Profile views](https://komarev.com/ghpvc/?username=zttnrkz&style=for-the-badge&color=E63946)
+- 🎓 En formation **DTS à la CMC Béni Mellal-Khénifra (OFPPT), 2025-2027**
+- 📍 Basé à **Agadir, Maroc**
+- 🔭 À la recherche d'un **stage d'un mois en mai 2027**
+- 🌱 En apprentissage continu à travers des projets concrets
 
-</div>
+## Je code avec
 
-## ✨ About Me
+<p align="left">
+  <a href="https://www.java.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
+  <a href="https://spring.io/projects/spring-boot" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="40" height="40"/></a>
+  <a href="https://react.dev" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/fr/docs/Web/JavaScript" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/fr/docs/Web/HTML" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/fr/docs/Web/CSS" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/></a>
+  <a href="https://getbootstrap.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="40" height="40"/></a>
+  <a href="https://www.mysql.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/></a>
+  <a href="https://www.postgresql.org" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/></a>
+  <a href="https://www.php.net" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="40" height="40"/></a>
+  <a href="https://www.python.org" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
+  <a href="https://git-scm.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
+  <a href="https://github.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/></a>
+  <a href="https://www.postman.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" width="40" height="40"/></a>
+</p>
 
-```java
-public class Zakaria {
-    String role        = "Java Full Stack Developer (in training)";
-    String school      = "CMC Béni Mellal-Khénifra (OFPPT) — DTS Java Web Full Stack, 2025-2027";
-    String location    = "Agadir, Morocco";
-    String[] building  = {"Markazna — tutoring-center management platform",
-                          "Mawaqit Salat — prayer times web app",
-                          "Pixel Heart — pixel-art arcade game"};
-    String goal        = "One-month internship starting May 2027";
-    String[] languages = {"Arabic (native)", "French (professional)", "English (technical)"};
-}
-```
+**Java · Spring Boot · React · JavaScript · HTML5 · CSS3 · Bootstrap · MySQL · PostgreSQL · PHP · Python · Git · GitHub · Postman · API REST**
 
-- 🎓 DTS student in **Java Web Full Stack Development** at CMC Béni Mellal-Khénifra (2025–2027)
-- 🏗️ Currently building **Markazna**, a multi-center management platform (React + Spring Boot + PostgreSQL) with an integrated AI assistant
-- 🔭 Looking for a **one-month internship in May 2027** (Agadir · Béni Mellal · Khouribga)
-- 🌱 Learning by building real projects and shipping them
+## Mes projets
 
-## 🧰 Tech Stack
+- **Markazna**
+- **Daftarna**
+- [**Pixel Heart Game**](https://github.com/zttnrkz/pixel-heart-game)
+- [**Mawaqit Salat**](https://github.com/zttnrkz/mawaqit-salat)
 
-**Languages**
+## Me contacter
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Frameworks & Libraries**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-
-**Data & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| **Markazna — مركزنا** *(in development)* | Multi-center tutoring management platform: students, teachers, groups, payments, receipts, reports and an integrated AI assistant | React · Spring Boot · MySQL |
-| [**Pixel Heart**](https://github.com/zttnrkz/PixelHeartGame) — [play it live](https://pixelheartgame.netlify.app/) | Pixel-art arcade game, playable on desktop and mobile | HTML · CSS · JavaScript |
-| [**Mawaqit Salat**](https://github.com/zttnrkz/mawaqitSalat) | Prayer times web app with city search and live countdown | JavaScript · Aladhan API · Bootstrap |
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zttnrkz&show_icons=true&theme=dark&hide_border=true)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=zttnrkz&theme=dark&hide_border=true)
-
-</div>
-
-## 🌱 Currently
-
-| | |
-|---|---|
-| 🔨 Working on | Markazna |
-| 📚 Learning | Spring Boot · React · MySQL |
-
-
-## 📫 Let's Connect
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliozakarianaittizi.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-nait-tizi-868b5544a)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://portfoliozakarianaittizi.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zttnrkz)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zakaria20nait20@gmail.com)
 
-<div align="center">
-
-*From zero to hero .*
-
-</div>
+📧 zakaria20nait20@gmail.com
